@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="end"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/tvUserMsg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="280dp"
+        android:background="@android:drawable/dialog_holo_dark_frame"
+        android:backgroundTint="#2E2E2E"
+        android:padding="16dp"
+        android:text="User message"
+        android:textColor="#E0E0E0"
+        android:textSize="16sp" />
+</LinearLayout>

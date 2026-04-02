@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="start"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/tvAiMsg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="280dp"
+        android:background="@android:drawable/dialog_holo_dark_frame"
+        android:backgroundTint="#BB86FC"
+        android:padding="16dp"
+        android:text="AI response"
+        android:textColor="#121212"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+</LinearLayout>
